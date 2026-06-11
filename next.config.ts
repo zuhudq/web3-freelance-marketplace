@@ -1,7 +1,11 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  /* Hapus atau comment baris output: 'export' di sini */
+  // output: 'export',
+  images: {
+    unoptimized: true,
+  },
 };
 
 export default nextConfig;

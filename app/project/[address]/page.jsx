@@ -1,5 +1,6 @@
 "use client";
 
+export const dynamic = "force-static";
 import { useEffect, useState, useCallback } from "react";
 import { useParams, useRouter } from "next/navigation";
 import { ethers } from "ethers";
